@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Time Table</title>
+</head>
+<body>
+
+<h2 align="center">CLASS TIME TABLE</h2>
+
+<table border="1" align="center" cellpadding="10" cellspacing="0">
+
+<thead style="background-color: lightblue;">
+<tr>
+<th>Day</th>
+<th>9-10</th>
+<th>10-11</th>
+<th>11-12</th>
+<th>12-1</th>
+<th>1-2</th>
+<th>2-3</th>
+</tr>
+</thead>
+
+<tbody align="center">
+<tr style="background-color: #f2f2f2;">
+<th>Monday</th>
+<td>Maths</td>
+<td>English</td>
+<td colspan="2" bgcolor="lightgreen">Lab</td>
+<td rowspan="5" bgcolor="yellow">Lunch</td>
+<td>Science</td>
+</tr>
+
+<tr>
+<th>Tuesday</th>
+<td>Physics</td>
+<td>Maths</td>
+<td bgcolor="orange">Elective</td>
+<td>English</td>
+<td>Computer</td>
+</tr>
+
+<tr style="background-color: #f2f2f2;">
+<th>Wednesday</th>
+<td>English</td>
+<td>Science</td>
+<td colspan="2" bgcolor="lightgreen">Lab</td>
+<td>Maths</td>
+</tr>
+
+<tr>
+<th>Thursday</th>
+<td>Maths</td>
+<td bgcolor="orange">Elective</td>
+<td>Physics</td>
+<td>English</td>
+<td>Science</td>
+</tr>
+
+<tr style="background-color: #f2f2f2;">
+<th>Friday</th>
+<td>Computer</td>
+<td>Maths</td>
+<td>English</td>
+<td>Physics</td>
+<td>Science</td>
+</tr>
+</tbody>
+
+<tfoot style="background-color: lightblue;">
+<tr>
+<td colspan="7" align="center"> End of Time Table
+</td>
+</tr>
+</tfoot>
+
+</table>
+
+</body>
+</html>

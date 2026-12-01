@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+
+<style>
+body {
+background-color: lightblue; font-family: Arial;
+}
+
+h2 {
+color: darkblue; text-align: center;
+}
+
+table {
+background-color: white; padding: 15px;
+margin: auto;
+border: 2px solid blue;
+}
+
+td {
+padding: 8px; color: darkgreen; font-size: 16px;
+}
+
+input, select, textarea { background-color: lightyellow; padding: 5px;
+}
+
+input[type="submit"] { background-color: green; color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>STUDENT REGISTRATION FORM</h2>
+
+<form>
+<table>
+
+<tr>
+<td>Name:</td>
+<td><input type="text" placeholder="Enter Name"></td>
+</tr>
+
+<tr>
+<td>Password:</td>
+<td><input type="password"></td>
+</tr>
+
+<tr>
+<td>Email:</td>
+<td><input type="email"></td>
+</tr>
+
+<tr>
+<td>Age:</td>
+<td><input type="number"></td>
+ 
+</tr>
+
+<tr>
+<td>Date of Birth:</td>
+<td><input type="date"></td>
+</tr>
+
+<tr>
+<td>Gender:</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</td>
+</tr>
+
+<tr>
+<td>Hobbies:</td>
+<td>
+<input type="checkbox"> Reading
+<input type="checkbox"> Sports
+</td>
+</tr>
+
+<tr>
+<td>Course:</td>
+<td>
+<select>
+<option>BCA</option>
+<option>BSc</option>
+<option>BCom</option>
+<option>BBA</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Address:</td>
+<td><textarea rows="3"></textarea></td>
+</tr>
+
+<tr>
+<td>Upload Photo:</td>
+<td><input type="file"></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+</td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>
